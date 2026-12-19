@@ -20,3 +20,4 @@ The Strategy Tester report is also attached, along with the following input para
 **Backtesting Parameters:**
 - Initial Deposit: $10,000
 - Leverage: 1:100
+- Backtesting period - M5 (2018.03.01 - 2025.10.30)
