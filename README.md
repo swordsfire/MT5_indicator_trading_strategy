@@ -5,3 +5,18 @@ The strategy initially analyzes correlations and directional relationships betwe
 For trade confirmation, the strategy incorporates multiple layers of filters, including Moving Average crossovers, the Parabolic SAR indicator and an analysis of the speed of price movements. It also implements advanced risk management features, such as trailing stop-losses and restrictions on opening multiple simultaneous trades using the same strategy.
 
 Additionally, the project tracks various trading performance metrics and statistics to evaluate and compare the performance of each strategy.
+
+The Strategy Tester report is also attached, along with the following input parameters:
+
+**Strategy Parameters:**
+- Timeframe: M5 (5 minutes)
+- Fast MA: 49
+- Slow MA: 323
+- Fixed Stop-Loss: 200 points (20 pips)
+- Trailing Stop-Loss Trigger: 160 points (16 pips)
+- Trailing Stop-Loss Distance: 95 points (9.5 pips)
+- Lookback Bar Period: 5
+
+**Backtesting Parameters:**
+- Initial Deposit: $10,000
+- Leverage: 1:100
